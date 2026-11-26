@@ -1,4 +1,4 @@
-# 🎮 SGBD Games — Guia de Revisão e Lista de Exercícios (4º Bimestre)
+#  SGBD Games — Guia de Revisão e Lista de Exercícios (4º Bimestre)
 
 > **Disciplina:** Banco de Dados – SGBD Games | **Curso:** Técnico em Games – 1º Ano
 >
@@ -8,7 +8,7 @@ Este documento reúne o **fluxo de evolução e refinamento de tabelas SQL**, o 
 
 ---
 
-## 🧩 Parte 1: Fluxo de Refinamento de Banco de Dados (Comandos e Queries)
+##  Parte 1: Fluxo de Refinamento de Banco de Dados (Comandos e Queries)
 
 O diagrama abaixo representa o ciclo de vida real da criação de tabelas para um jogo: começamos com um protótipo simples e aplicamos camadas de segurança (*constraints*) para impedir bugs, trapaças (*exploits*) e perda de integridade no servidor.
 
@@ -27,7 +27,7 @@ flowchart TD
 
 ---
 
-## 🔍 Parte 2: Mapa Resumo das Queries e Constraints
+##  Parte 2: Mapa Resumo das Queries e Constraints
 
 Utilize este diagrama e a tabela abaixo como cola rápida (*cheatsheet*) durante a resolução dos exercícios.
 
@@ -52,7 +52,7 @@ flowchart LR
 
 ---
 
-## 📝 Parte 3: Lista de Exercícios de Revisão (Jogo de Plataforma)
+##  Parte 3: Lista de Exercícios de Revisão (Jogo de Plataforma)
 
 ```mermaid
 flowchart TD
@@ -62,7 +62,7 @@ flowchart TD
     BB["<b>BLOCO B: Questões Práticas SQL (6 a 10)</b><br/>Foco: Criação de tabelas e refinamento<br/>progressivo passo a passo."]
 ```
 
-### 📖 Contexto do Projeto (*Cyber Hop*)
+###  Contexto do Projeto (*Cyber Hop*)
 
 Você foi contratado como **Desenvolvedor de Banco de Dados** pelo estúdio **Pixel Jump** para estruturar a persistência de dados de um novo jogo de plataforma 2D chamado ***Cyber Hop***.
 
@@ -71,7 +71,7 @@ Você foi contratado como **Desenvolvedor de Banco de Dados** pelo estúdio **Pi
 
 ---
 
-### 🧠 Bloco A — Questões Discursivas (Conceitos)
+###  Bloco A — Questões Discursivas (Conceitos)
 
 > *Responda explicando com suas palavras o funcionamento técnico e o impacto no jogo.*
 
@@ -87,7 +87,7 @@ Você foi contratado como **Desenvolvedor de Banco de Dados** pelo estúdio **Pi
 
 ---
 
-### 💻 Bloco B — Questões Práticas (Elaboração e Refinamento SQL)
+###  Bloco B — Questões Práticas (Elaboração e Refinamento SQL)
 
 > *Escreva os comandos SQL completos seguindo a evolução etapa por etapa.*
 
